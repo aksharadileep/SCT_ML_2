@@ -1,0 +1,12 @@
+================================================================================
+CUSTOMER SEGMENTATION REPORT
+Task: SCT_ML_2 - K-Means Clustering
+================================================================================
+
+DATASET INFORMATION:
+- Total Customers: 200
+- Features Used: ['Annual_Income', 'Spending_Score']
+- Optimal K: 5
+- Silhouette Score: 0.555
+
+CLUSTER PROFILES:
